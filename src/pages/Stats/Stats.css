@@ -1,0 +1,62 @@
+.stats-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+.type-selector {
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.type-selector .adm-selector {
+  width: 100%;
+  display: flex;
+}
+
+.type-selector .adm-selector-item {
+  flex: 1;
+  box-sizing: border-box;
+}
+
+.date-selector {
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.date-display {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1890ff;
+  padding: 12px 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.stats-tabs {
+  background: white;
+  width: 100%;
+}
+
+.stats-tabs .adm-tabs-content {
+  width: 100% !important;
+}
+
+.stats-tabs .adm-tabs-tab-wrapper {
+  width: 100% !important;
+}
+
+.stats-tabs .adm-tabs-tab-list {
+  width: 100% !important;
+}
